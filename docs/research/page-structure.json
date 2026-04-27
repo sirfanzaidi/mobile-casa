@@ -1,0 +1,87 @@
+{
+  "title": "Mobile Accessories Shop | Core",
+  "url": "https://www.core-retail.com/portal/",
+  "sections": [
+    {
+      "index": 0,
+      "tag": "section",
+      "selector": "#cat-l1",
+      "className": "",
+      "id": "cat-l1",
+      "height": 286.546875,
+      "text": "Explore Core's mobile accessories"
+    },
+    {
+      "index": 1,
+      "tag": "section",
+      "selector": "#cat-l2",
+      "className": "",
+      "id": "cat-l2",
+      "height": 179.5,
+      "text": ""
+    },
+    {
+      "index": 2,
+      "tag": "section",
+      "selector": "section",
+      "className": "",
+      "id": "",
+      "height": 228.28125,
+      "text": "Get more with Core"
+    },
+    {
+      "index": 3,
+      "tag": "footer",
+      "selector": "#footer-area",
+      "className": "",
+      "id": "footer-area",
+      "height": 307,
+      "text": ""
+    },
+    {
+      "index": 5,
+      "tag": "div",
+      "selector": ".container",
+      "className": "container",
+      "id": "",
+      "height": 54,
+      "text": ""
+    },
+    {
+      "index": 8,
+      "tag": "div",
+      "selector": ".menu-container",
+      "className": "menu-container toggle-area",
+      "id": "",
+      "height": 51,
+      "text": "BACK"
+    },
+    {
+      "index": 9,
+      "tag": "div",
+      "selector": ".container",
+      "className": "container",
+      "id": "",
+      "height": 51,
+      "text": "BACK\n        \n        \n            \n                \n                    Shop"
+    },
+    {
+      "index": 11,
+      "tag": "div",
+      "selector": ".container",
+      "className": "container",
+      "id": "",
+      "height": 1018,
+      "text": ""
+    },
+    {
+      "index": 12,
+      "tag": "div",
+      "selector": ".container",
+      "className": "container",
+      "id": "",
+      "height": 183,
+      "text": ""
+    }
+  ]
+}

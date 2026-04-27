@@ -1,0 +1,63 @@
+{
+  "header": {
+    "logo": "Core",
+    "links": []
+  },
+  "carousel": {
+    "banners": [
+      {
+        "alt": "*Category*",
+        "src": "https://core-retail.com/portal/images/cable-tile.png"
+      },
+      {
+        "alt": "*Category*",
+        "src": "https://core-retail.com/portal/images/charge-tile.png"
+      },
+      {
+        "alt": "*Category*",
+        "src": "https://core-retail.com/portal/images/audio-tile.png"
+      },
+      {
+        "alt": "*Category*",
+        "src": "https://core-retail.com/portal/images/car-tile.png"
+      }
+    ]
+  },
+  "categories": {
+    "tiles": [
+      {
+        "text": "PHONE BATTERIES",
+        "href": "https://core-retail.com/portal/products/?tag=phone-repairs",
+        "image": "https://core-retail.com/portal/images/phbattery-tile.png"
+      },
+      {
+        "text": "SCREEN PROTECTORS",
+        "href": "https://core-retail.com/portal/products/?tag=screen-protectors",
+        "image": "https://core-retail.com/portal/images/screen-protectors-tile.png"
+      },
+      {
+        "text": "LCD SCREENS",
+        "href": "https://core-retail.com/portal/products/?tag=lcd-screens",
+        "image": "https://core-retail.com/portal/images/lcd-tile.png"
+      },
+      {
+        "text": "BATTERIES",
+        "href": "https://core-retail.com/portal/products/?tag=batteries",
+        "image": "https://core-retail.com/portal/images/batteries-tile.png"
+      },
+      {
+        "text": "LARGE BUNDLES",
+        "href": "https://core-retail.com/portal/products/?tag=bundles",
+        "image": "https://core-retail.com/portal/images/bundles-tile-1.png"
+      },
+      {
+        "text": "SMALL BUNDLES",
+        "href": "https://core-retail.com/portal/products/?tag=bundles",
+        "image": "https://core-retail.com/portal/images/bundles-tile-2.png"
+      }
+    ]
+  },
+  "footer": {
+    "sections": []
+  }
+}

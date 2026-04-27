@@ -1,9 +1,19 @@
+import { Header } from "@/components/Header";
+import { HeroCarousel } from "@/components/HeroCarousel";
+import { CategoryGrid } from "@/components/CategoryGrid";
+import { PromotionalTiles } from "@/components/PromotionalTiles";
+import { Footer } from "@/components/Footer";
+
 export default function Home() {
   return (
-    <main className="flex min-h-screen items-center justify-center">
-      <p className="text-muted-foreground">
-        Clone target not yet built. Run <code className="font-mono text-foreground">/clone-website</code> to start.
-      </p>
-    </main>
+    <>
+      <Header />
+      <main className="pt-[132.5px]">
+        <HeroCarousel />
+        <CategoryGrid />
+        <PromotionalTiles />
+      </main>
+      <Footer />
+    </>
   );
 }
